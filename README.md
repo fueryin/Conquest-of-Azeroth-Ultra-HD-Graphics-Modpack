@@ -1,7 +1,7 @@
 
 # 🌌 Ascension: Conquest of Azeroth – Ultra-HD Mod Pack
 
-**Updated to bypass Azerothcore Secruity check**
+**Updated to bypass Azerothcore Security check**
 **Added 64 Quest log**
 **Added Ping System**
 
