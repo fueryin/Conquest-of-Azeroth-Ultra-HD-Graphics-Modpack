@@ -94,6 +94,8 @@ In addition to the HD patches, the download includes several additional enhancem
 - Leatrix Plus – Major quality-of-life improvements, including auto-repair, faster looting.
 - Enhanced Battleground Scoreboard – Displays CoA classes on the battleground scoreboard.
 - CoaTooltip – Displays player specialization, item level, and PvE power in tooltips.
+- QueueGuard – Instantly switches back to your CoA client when a Dungeon Finder queue pops, allowing you to browse the web or use other applications while waiting.
+  - Setup: Navigate to `Interface\AddOns\QueueGuard\CompanionApp` and launch `QueueGuardApp.exe` before queuing.
 
 ---
 
