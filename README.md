@@ -61,11 +61,10 @@ Any patch can be removed, except **patch-ZZB, patch-ZZD, and patch-ZZE**, which 
 
 In addition to the HD patches, the download includes several additional enhancements.
 
-**🖥️ 64-Bit Conquest of Azeroth Client (Required)**
+**🖥️ 64-Bit Conquest of Azeroth Client (Not Required)**
 
 - Custom 64-bit client included with the mod pack.
 - Significantly more performance than the original 32-bit client.
-- Required to run this overhaul.
 
 **🌄 LuxVelum**
 
